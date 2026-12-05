@@ -36,7 +36,7 @@ yhat = "yhatlabs._cli:main"
 
 [project.urls]
 Homepage = "https://yhatlabs.com/models"
-Documentation = "https://yhatlabs.com/models"
+Documentation = "https://yhatlabs.com/models/docs"
 Repository = "https://github.com/yhatlabs/yhatlabs-python"
 Changelog = "https://github.com/yhatlabs/yhatlabs-python/blob/main/CHANGELOG.md"
 
